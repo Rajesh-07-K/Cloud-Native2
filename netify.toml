@@ -1,0 +1,18 @@
+// Serve about JS
+app.get('/about.js', (req, res) => {
+    res.sendFile(path.join(__dirname, 'about.js'));
+});
+
+// ========================
+// 🤖 CHATBOT FILES
+// ========================
+
+// Serve chatbot CSS
+app.get('/chatbot.css', (req, res) => {
+    res.sendFile(path.join(__dirname, 'chatbot.css'));
+});
+
+// Serve chatbot JS
+app.get('/chatbot.js', (req, res) => {
+    res.sendFile(path.join(__dirname, 'chatbot.js'));
+});

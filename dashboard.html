@@ -468,5 +468,103 @@
     </div>
 
     <script src="dashboard.js"></script>
+    <!-- Chatbot Widget -->
+<div class="chatbot-widget" id="chatbotWidget">
+    <!-- Chatbot Header -->
+    <div class="chatbot-header" id="chatbotToggle">
+        <div class="chatbot-header-content">
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-info">
+                <h3>Cloud Assistant</h3>
+                <p>Online • Ready to help</p>
+            </div>
+            <div class="chatbot-actions">
+                <button class="chatbot-action-btn minimize-btn" id="chatbotMinimize">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <button class="chatbot-action-btn close-btn" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Body -->
+    <div class="chatbot-body" id="chatbotBody">
+        <!-- Chat Messages Container -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message will be added here by JavaScript -->
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-action-btn" data-action="help">
+                <i class="fas fa-question-circle"></i>
+                <span>Help</span>
+            </button>
+            <button class="quick-action-btn" data-action="features">
+                <i class="fas fa-star"></i>
+                <span>Features</span>
+            </button>
+            <button class="quick-action-btn" data-action="troubleshoot">
+                <i class="fas fa-tools"></i>
+                <span>Troubleshoot</span>
+            </button>
+            <button class="quick-action-btn" data-action="knowledge">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Knowledge</span>
+            </button>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <input type="text" 
+                       class="chat-input" 
+                       id="chatInput" 
+                       placeholder="Type your message here..."
+                       autocomplete="off">
+                <button class="send-btn" id="sendMessageBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="input-actions">
+                <button class="input-action-btn" id="attachFileBtn">
+                    <i class="fas fa-paperclip"></i>
+                </button>
+                <button class="input-action-btn" id="emojiBtn">
+                    <i class="fas fa-smile"></i>
+                </button>
+                <button class="input-action-btn" id="voiceInputBtn">
+                    <i class="fas fa-microphone"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Footer -->
+    <div class="chatbot-footer">
+        <p>Powered by Cloud Native AI • <span id="chatbotStatus">Online</span></p>
+    </div>
+
+    <!-- Minimized Chatbot -->
+    <div class="chatbot-minimized" id="chatbotMinimized">
+        <div class="minimized-content" id="chatbotMinimizedToggle">
+            <div class="minimized-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="minimized-info">
+                <h4>Cloud Assistant</h4>
+                <p>Click to chat</p>
+            </div>
+            <div class="notification-badge" id="chatNotificationBadge">0</div>
+        </div>
+    </div>
+</div>
+
+<!-- Add chatbot.js at the end -->
+<script src="chatbot.js"></script>
 </body>
 </html>

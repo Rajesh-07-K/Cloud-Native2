@@ -657,7 +657,24 @@ app.get('/api/dashboard/stats', authenticateToken, (req, res) => {
         timestamp: new Date().toISOString()
     });
 });
+// Serve about JS
+app.get('/about.js', (req, res) => {
+    res.sendFile(path.join(__dirname, 'about.js'));
+});
 
+// ========================
+// 🤖 CHATBOT FILES
+// ========================
+
+// Serve chatbot CSS
+app.get('/chatbot.css', (req, res) => {
+    res.sendFile(path.join(__dirname, 'chatbot.css'));
+});
+
+// Serve chatbot JS
+app.get('/chatbot.js', (req, res) => {
+    res.sendFile(path.join(__dirname, 'chatbot.js'));
+});
 // User activity API
 app.get('/api/dashboard/activity', authenticateToken, (req, res) => {
     const activities = [

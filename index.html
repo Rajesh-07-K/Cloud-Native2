@@ -59,6 +59,17 @@
     </div>
     
     <script src="script.js"></script>
+    <script src="mock-server.js"></script>
+<script>
+    // Detect if we're on Netlify or localhost
+    const IS_NETLIFY = window.location.hostname !== 'localhost' && 
+                       window.location.hostname !== '127.0.0.1';
     
+    if (IS_NETLIFY) {
+        console.log('Running on Netlify - Using mock API');
+        // Override API endpoints
+        window.API_MODE = 'MOCK';
+    }
+</script>
 </body>
 </html>

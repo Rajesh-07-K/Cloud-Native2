@@ -48,6 +48,31 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
     }
 
+    // Add chatbot toggle button to header
+const headerRight = document.querySelector('.header-right');
+const chatbotToggleBtn = document.createElement('button');
+chatbotToggleBtn.className = 'btn secondary-btn';
+chatbotToggleBtn.id = 'dashboardChatbotToggle';
+chatbotToggleBtn.innerHTML = '<i class="fas fa-robot"></i> Assistant';
+chatbotToggleBtn.style.marginRight = '10px';
+
+// Insert before notifications
+headerRight.insertBefore(chatbotToggleBtn, headerRight.firstChild);
+
+// Add event listener
+chatbotToggleBtn.addEventListener('click', () => {
+    // This will toggle the chatbot if it exists
+    const chatbotWidget = document.getElementById('chatbotWidget');
+    if (chatbotWidget) {
+        chatbotWidget.classList.toggle('active');
+        
+        // If minimized, restore it
+        const chatbotMinimized = document.getElementById('chatbotMinimized');
+        if (chatbotMinimized && !chatbotMinimized.classList.contains('hidden')) {
+            chatbotMinimized.classList.add('hidden');
+        }
+    }
+});
     // Load user profile
     async function loadUserProfile() {
         const token = getToken();

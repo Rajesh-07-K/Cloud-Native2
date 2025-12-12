@@ -1029,4 +1029,29 @@ body {
         gap: 15px;
         text-align: center;
     }
+    /* Chatbot Toggle Button in Header */
+#dashboardChatbotToggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    background: linear-gradient(135deg, #4b0082 0%, #7b52ab 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#dashboardChatbotToggle:hover {
+    background: linear-gradient(135deg, #3a0068 0%, #6a42a1 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(75, 0, 130, 0.3);
+}
+
+#dashboardChatbotToggle i {
+    font-size: 16px;
+}
 }
